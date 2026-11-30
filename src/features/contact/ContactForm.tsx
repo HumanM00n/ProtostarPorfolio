@@ -120,7 +120,7 @@ export function ContactForm({
             maxLength={CONTACT_LIMITS.name}
             value={fields.name}
             onChange={(e) => set("name")(e.target.value)}
-            placeholder="Prénom et nom"
+            placeholder="Nom et Prénom"
             autoComplete="name"
             aria-invalid={Boolean(fieldError("name"))}
           />
@@ -153,7 +153,7 @@ export function ContactForm({
             maxLength={CONTACT_LIMITS.email}
             value={fields.email}
             onChange={(e) => set("email")(e.target.value)}
-            placeholder="vous@entreprise.fr"
+            placeholder="votre@entreprise.fr"
             autoComplete="email"
             aria-invalid={Boolean(fieldError("email"))}
           />

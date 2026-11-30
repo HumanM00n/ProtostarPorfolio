@@ -9,7 +9,7 @@ type PartnershipMail = {
 
 /** Construit le lien mailto: pré-rempli pour une demande de partenariat. */
 export function buildPartnershipMailto({ to, name, structure, email, tier, message }: PartnershipMail) {
-  const subject = `Partenariat karting 2026${structure ? ` — ${structure}` : ""}`;
+  const subject = `Partenariat karting 2027${structure ? ` — ${structure}` : ""}`;
   const body = [
     "Bonjour,",
     "",
