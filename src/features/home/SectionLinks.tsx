@@ -6,10 +6,10 @@ import { ArrowUpRight } from "@/components/ui/icons";
 /** Accroches de la page d'accueil vers chaque page du site. */
 const teasers: Record<string, string> = {
   "/pilote": "Parcours, méthode et ambitions : qui se cache derrière le casque.",
-  "/palmares": "Six saisons de résultats et le calendrier complet de 2026.",
+  "/palmares": "Un début de saison rempli d'envie et un calendrier complet pour 2027.",
   "/en-piste": "Le paddock, les départs, les réglages : la saison en images.",
   "/partenaires": "Trois formules pour associer votre marque à une trajectoire.",
-  "/contact": "Un projet, une question ? Réponse personnelle sous 48 h.",
+  "/contact": "Un projet, une question ? Un retour rapide, promis",
 };
 
 export function SectionLinks() {
