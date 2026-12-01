@@ -24,7 +24,7 @@ jobs:
           persist-credentials: false
 
       - name: Envoyer le résumé
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_PROD_WEBHOOK_URL }}
           SITE_URL: ${{ vars.SITE_URL }}
