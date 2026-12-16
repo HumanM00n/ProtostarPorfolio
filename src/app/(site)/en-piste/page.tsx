@@ -56,9 +56,10 @@ export default function EnPistePage() {
               src={site.identity.actionImage}
               alt="Karting en pleine vitesse sur la piste"
               className="absolute inset-0 h-full w-full"
-              imgClassName="opacity-35 grayscale-[40%]"
+              imgClassName="opacity-80"
+              position="50% 25%"
             />
-            <div className="absolute inset-0 bg-linear-to-r from-ink via-ink/80 to-ink/20" aria-hidden="true" />
+            <div className="absolute inset-0 bg-linear-to-r from-ink via-ink/60 to-transparent" aria-hidden="true" />
             <div className="relative z-10 flex flex-col justify-between gap-6 p-6 text-paper md:flex-row md:items-end md:p-10">
               <div>
                 <div className="label-mono text-[9px] text-volt">Un objectif à suivre </div>
