@@ -103,7 +103,7 @@ export function ContactForm({
       </div>
 
       {/* Honeypot : invisible pour les humains, rempli par les robots. */}
-      <div aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">
+      <div aria-hidden="true" className="absolute left-[-10000px] h-px w-px overflow-hidden">
         <label>
           Ne pas remplir
           <input type="text" name={HONEYPOT_FIELD} tabIndex={-1} autoComplete="off" defaultValue="" />

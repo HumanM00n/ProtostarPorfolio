@@ -10,11 +10,12 @@
     "location": "Paris, France",
     "since": "2023",
     "license": "",
-    "headlineA": "Chaque étoile commence quelque part.",
-    "headlineB": "Bienvenue chez Protostar !",
+    "headlineA": "Une étoile ne naît pas étoile,",
+    "headlineB": "elle le devient.",
     "kicker": "Saison 2027",
     "intro": "17 ans, jeune pilote de karting basé sur Paris, qui veut transformer son rêve en un objectif concret. Je construis petit à petit mon parcours vers le sport automobile, et cherche à m’entourer de sponsors qui veulent une visibilité réelle, et une histoire authentique, auprès d’une communauté passionnée et engagée, une histoire dont le début n’a pas été facile mais dont la fin reste à écrire, et un projet fou, mais pas irréalisable.",
-    "availability": "Recherche active de partenaires pour la saison 2027"
+    "availability": "Recherche active de partenaires pour la saison 2027",
+    "portrait": "/photos/imgProtostarHome.png"
   },
   "stats": [
     {

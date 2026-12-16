@@ -41,15 +41,15 @@ export function Nav({ brand, support }: { brand: string; support: { label: strin
           scrolled ? "bg-ink/95" : "bg-ink/75",
         )}
       >
-        <div className="wrap flex h-[70px] items-center justify-between gap-5 md:h-[82px]">
+        <div className="wrap flex h-17.5 items-center justify-between gap-5 md:h-20.5">
           <NavLink href="/" className="flex shrink-0 items-center" aria-label={`${brand} — accueil`}>
             <Image
-              src="/assets/enPiste/logo-protostar.png"
+              src="/assets/enPiste/logoNavTribal.png"
               alt={brand}
-              width={640}
-              height={267}
+              width={1024}
+              height={1024}
               priority
-              className="h-11 w-auto md:h-[52px]"
+              className="h-14 w-14 object-cover md:h-18 md:w-18"
             />
           </NavLink>
 
@@ -97,7 +97,7 @@ export function Nav({ brand, support }: { brand: string; support: { label: strin
       {mobileOpen && (
         <div className="grain fixed inset-0 z-[80] flex flex-col bg-ink text-paper lg:hidden">
           <div className="wrap flex h-[70px] shrink-0 items-center justify-between border-b border-paper/10">
-            <Image src="/assets/enPiste/logo-protostar.png" alt={brand} width={640} height={267} className="h-10 w-auto" />
+            <Image src="/assets/enPiste/logoNavTribal.png" alt={brand} width={1024} height={1024} className="h-14 w-14 object-cover" />
             <button
               type="button"
               onClick={close}

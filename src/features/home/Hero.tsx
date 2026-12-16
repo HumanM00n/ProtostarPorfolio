@@ -94,10 +94,6 @@ export function Hero() {
 
           <div className="lg:col-span-5">
             <div className="relative mx-auto w-full max-w-105 pb-8 pl-6 pr-4 sm:pb-10 sm:pl-10 lg:max-w-none">
-              <div className="pointer-events-none absolute left-0 top-8 hidden h-32 w-px bg-volt/60 lg:block" aria-hidden="true" />
-              <div className="pointer-events-none absolute left-0 top-40 hidden origin-left translate-y-12 -rotate-90 whitespace-nowrap pl-1 lg:block">
-                <span className="label-mono text-[8px] text-paper/30">Portrait — Paddock 2025</span>
-              </div>
 
               <div className="clip-slant relative aspect-4/5 overflow-hidden border-[3px] border-white bg-carbon shadow-[0_0_70px_rgba(255,30,45,0.28)]">
                 <SmartImage
