@@ -5,7 +5,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { Reveal } from "@/components/ui/Reveal";
 import { PartnersGrid } from "@/features/partners/PartnersGrid";
 import { ProofPoints } from "@/features/partners/ProofPoints";
-import { TierCard } from "@/features/partners/TierCard";
+import { TierGrid } from "@/features/partners/TierGrid";
 
 export const metadata: Metadata = {
   title: "Partenaires",
@@ -70,11 +70,7 @@ export default function PartenairesPage() {
           </Reveal>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
-            {site.tiers.map((tier, index) => (
-              <Reveal key={tier.id} delay={index * 80} className="flex">
-                <TierCard tier={tier} index={index} />
-              </Reveal>
-            ))}
+            <TierGrid tiers={site.tiers} />
           </div>
         </div>
 

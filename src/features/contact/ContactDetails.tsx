@@ -23,19 +23,6 @@ export function ContactDetails() {
           <ArrowUpRight className="h-4 w-4 text-paper/30 transition-colors group-hover:text-volt" />
         </a>
         <CopyEmailButton email={contact.email} />
-        <a
-          href={telHref(contact.phone)}
-          className="group flex items-center justify-between gap-4 border-b border-paper/10 py-4 transition-colors hover:bg-paper/3"
-        >
-          <span className="flex items-center gap-3">
-            <Phone className="h-4 w-4 text-volt" />
-            <span>
-              <span className="label-mono block text-[8px] text-paper/35">Téléphone</span>
-              <span className="mt-0.5 block text-sm font-medium text-paper">{contact.phone}</span>
-            </span>
-          </span>
-          <ArrowUpRight className="h-4 w-4 text-paper/30 transition-colors group-hover:text-volt" />
-        </a>
         <div className="flex items-center gap-3 border-b border-paper/10 py-4">
           <MapPin className="h-4 w-4 text-volt" />
           <span>

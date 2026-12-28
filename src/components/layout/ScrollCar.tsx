@@ -64,7 +64,12 @@ export function ScrollCar() {
     const onCar = event.clientY >= carRect.top && event.clientY <= carRect.bottom;
     // Clic sur la voiture : on la garde sous le pointeur. Clic sur la piste : on centre la voiture.
     grabOffset.current = onCar ? event.clientY - carRect.top : carRect.height / 2;
-    event.currentTarget.setPointerCapture(event.pointerId);
+    try {
+      event.currentTarget.setPointerCapture(event.pointerId);
+    } catch {
+      // Pointeur déjà relâché (clics très rapides) : on ignore.
+      return;
+    }
     event.currentTarget.dataset.dragging = "true";
     if (!onCar) scrollToPointer(event.clientY);
   };
@@ -74,7 +79,10 @@ export function ScrollCar() {
   };
 
   const onPointerUp = (event: PointerEvent<HTMLDivElement>) => {
-    event.currentTarget.releasePointerCapture(event.pointerId);
+    // Sans ce test, relâcher un pointeur non capturé lève une erreur (clics rapides, clic droit…).
+    if (event.currentTarget.hasPointerCapture(event.pointerId)) {
+      event.currentTarget.releasePointerCapture(event.pointerId);
+    }
     delete event.currentTarget.dataset.dragging;
   };
 
