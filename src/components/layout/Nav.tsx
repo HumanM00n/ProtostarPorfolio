@@ -95,7 +95,7 @@ export function Nav({ brand, support }: { brand: string; support: { label: strin
       </header>
 
       {mobileOpen && (
-        <div className="grain fixed inset-0 z-[80] flex flex-col bg-ink text-paper lg:hidden">
+        <div className="fixed inset-0 z-80 flex flex-col bg-ink text-paper lg:hidden">
           <div className="wrap flex h-[70px] shrink-0 items-center justify-between border-b border-paper/10">
             <Image src="/assets/enPiste/logoNavTribal.png" alt={brand} width={1024} height={1024} className="h-14 w-14 object-cover" />
             <button

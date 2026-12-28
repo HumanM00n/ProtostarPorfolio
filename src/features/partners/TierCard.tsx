@@ -3,20 +3,19 @@ import type { Tier } from "@/data/types";
 import { cn } from "@/lib/cn";
 import { ArrowUpRight, Check, Lightning } from "@/components/ui/icons";
 
-/** Carte d'une formule. « Choisir » ouvre /contact avec la formule pré-sélectionnée. */
-export function TierCard({ tier, index }: { tier: Tier; index: number }) {
-  const featured = tier.featured;
+/**
+ * Carte d'une formule. « Choisir » ouvre /contact avec la formule pré-sélectionnée.
+ * `highlighted` : style mis en avant (fond noir, ombre rouge), piloté par TierGrid.
+ */
+export function TierCard({ tier, index, highlighted }: { tier: Tier; index: number; highlighted: boolean }) {
+  const featured = highlighted;
 
   return (
     <article className={cn(
-        "relative flex w-full flex-col border p-5 md:p-6",
+        "relative flex w-full flex-col border p-5 transition-[background-color,border-color,box-shadow,color] duration-300 md:p-6",
         featured ? "border-ink bg-ink text-paper shadow-[6px_6px_0_0_#ff1e2d]" : "border-ink/15 bg-paper",
       )}
-    >
-      {featured && (
-        <span className="label-mono absolute -top-2.75 left-5 bg-volt px-2.5 py-1 text-[8px] text-ink">4 façons de rouler avec moi.</span>
-      )}
-      
+    >      
       <div className="flex items-start justify-between gap-3">
         <div>
           <div className={cn("label-mono text-[8px]", featured ? "text-paper/40" : "text-ink/35")}>Formule 0{index + 1}</div>
